@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+}
+nav {
+    width: 20%;
+    background-color: blue;
+}
+.kanan {
+    width: 80%;
+    background-color: blueviolet;
+}
+header {
+    background-color: aqua;
+    height: 20%;
+}
+main {
+    display: flex;
+    background-color: brown;
+    height: 60%;
+}
+footer {
+    background-color:aqua;
+    height: 20%;
+}
+article {
+    width: 70%;
+    background-color: rgb(255, 128, 0);
+}
+aside {
+    width: 30%;
+    background-color: beige;
+}

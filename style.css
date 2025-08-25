@@ -1,0 +1,267 @@
+/* impor font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    object-fit: cover;
+}
+
+nav {
+    background-color: lightgray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+}
+
+.menu a{
+    margin: 2rem;
+    text-decoration: none;
+    color: black;
+    padding: 0.5rem;
+    border-radius: 5px;
+
+}
+
+.menu a:hover {
+    background-color: black;
+    color: white;
+}
+
+/* hero */
+#hero {
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+    background-image: url('hindia.jpg');
+    background-size: cover;
+}
+
+.kiri {
+    width: 60%;
+    color: black;
+}
+
+.kanan {
+
+    display: flex;
+    justify-content: flex-end;
+    width: 40%;
+}
+
+.kanan img {
+    width: 300px;
+    border-radius: 2rem;
+}
+
+.button {
+    display: flex;
+    margin-top: 3rem;
+}
+
+.button a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    border: 2px solid grey;
+    padding: 0.5rem 1rem;
+    margin-right: 1rem;
+    border-radius: 5px;
+}
+
+.button a:hover {
+    background-color: grey;
+    color: white;
+}
+
+/* section: skills */
+#skills {
+    text-align: center; 
+    background-color: lightgray;
+    padding: 5rem 0 10rem 0;
+    background-image: url(DOVES.webp);
+    background-size: cover;
+}
+
+#skills h2 {
+    font-size: 35px;
+}
+
+.skill img {
+    width: 40%;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px ;
+    padding: 3rem;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    gap: 20px;
+    height: auto;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+    backdrop-filter: blur(2px);
+}
+
+progress {
+  width: 100%;
+  height: 15px;
+}
+progress::-webkit-progress-bar { background: #f0f0f0; }
+progress::-webkit-progress-value { background: grey; }
+.percentage-text {
+  margin-left: 8px;
+  font-size: 12px;
+  color: rgb(0, 0, 0);
+}
+
+/* contact */
+
+#contact {
+    background-color: grey;
+    padding: 5rem;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 35px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+
+.contact-card {
+    width: 30%;
+    border: 2px solid white;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.contact-card p {
+    margin: 0;
+}
+
+.contact-card i {
+    margin-bottom: 1rem;
+}
+
+/* section who im */
+#who-am-i {
+    background-image: url(lagu.jpg);
+    background-size: cover;
+}
+
+.who-am-i {
+  padding: 100px 20px;
+  background-color: #f5f3f0; /* Warna latar yang lembut */
+  text-align: center;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.who-am-i h1 {
+  font-size: 4rem;
+  color: rgb(0, 0, 0); /* Warna soft yellow */
+  margin-bottom: 1rem;
+}
+
+.who-am-i p {
+  max-width: 800px;
+  margin: 0.5rem auto;
+  font-size: 1rem;
+  color: #000000;
+  line-height: 1.6;
+  text-transform: uppercase; /* seperti pada gambar */
+  letter-spacing: 1px;
+}
+
+.who-am-i p span {
+  color: grey; /* Warna soft yellow */
+  font-weight: bold;
+}
+
+.foto-container img {
+    width: 20%;
+    aspect-ratio: 1/2;
+    object-fit: cover;
+} 
+
+.foto-container img:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease-in-out;
+
+}
+
+.foto-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+/* footer */
+footer {
+    background-color: lightgray;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+
+
+
+
+/* responsive css */
+@media only screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+  .menu a {
+    font-size: small;
+    margin: 0;
+  }
+
+  #hero {
+    flex-direction: column-reverse;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .kiri {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .kanan {
+    width: 100%;
+    justify-content: center;
+  }
+  .button {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .contact-container {
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+  }
+
+  .contact-card {
+    width: 90%;
+  }
+
+}
